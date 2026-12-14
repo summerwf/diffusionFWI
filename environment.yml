@@ -1,0 +1,27 @@
+name: cdifffwi
+channels:
+- conda-forge
+- defaults
+dependencies:
+- python=3.11
+- pip
+- ninja
+- setuptools<81
+- numpy=1.26.0
+- scipy<1.14
+- matplotlib=3.7.2
+- pillow=10.0.1
+- pyyaml=6.0
+- tqdm=4.66.1
+- einops=0.7.0
+- tensorboard=2.12.1
+- pip:
+  - --extra-index-url https://download.pytorch.org/whl/cu128
+  - torch==2.7.1+cu128
+  - torchvision==0.22.1+cu128
+  - xformers==0.0.31.post1
+  - accelerate==0.23.0
+  - timm==0.9.7
+  - huggingface_hub==0.18.0
+  - safetensors==0.3.2
+  - ema-pytorch==0.2.3
